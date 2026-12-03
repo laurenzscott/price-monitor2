@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T23:41:49+00:00",
+  "checked_at": "2026-12-03T04:48:58+00:00",
   "count": 18,
   "items": {
     "https://www.berrybase.de/raspberry-pi-3-modell-a": {
@@ -38,9 +38,9 @@
       "url": "https://www.berrybase.de/raspberry-pi-4-computer-modell-b-2gb-ram"
     },
     "https://www.berrybase.de/raspberry-pi-4-computer-modell-b-3gb-ram": {
-      "in_stock": false,
+      "in_stock": true,
       "key": "https://www.berrybase.de/raspberry-pi-4-computer-modell-b-3gb-ram",
-      "price": "90.90",
+      "price": "91.00",
       "title": "Raspberry Pi 4 Computer Modell B, 3GB RAM",
       "url": "https://www.berrybase.de/raspberry-pi-4-computer-modell-b-3gb-ram"
     },
@@ -52,7 +52,7 @@
       "url": "https://www.berrybase.de/raspberry-pi-4-computer-modell-b-4gb-ram"
     },
     "https://www.berrybase.de/raspberry-pi-4-computer-modell-b-8gb-ram": {
-      "in_stock": false,
+      "in_stock": true,
       "key": "https://www.berrybase.de/raspberry-pi-4-computer-modell-b-8gb-ram",
       "price": "168.90",
       "title": "Raspberry Pi 4 Computer Modell B, 8GB RAM",
