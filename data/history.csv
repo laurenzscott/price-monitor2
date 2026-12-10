@@ -46,3 +46,6 @@ checked_at,kind,title,old,new,url
 2026-12-07T16:50:17+00:00,price,Raspberry Pi Zero WH,19.00,18.90,https://www.berrybase.de/raspberry-pi-zero-wh
 2026-12-08T16:31:15+00:00,price,Raspberry Pi Zero 2 WH,20.90,21.90,https://www.berrybase.de/raspberry-pi-zero-2-wh
 2026-12-09T18:47:47+00:00,stock,Raspberry Pi 3 Modell B+,in stock,out of stock,https://www.berrybase.de/raspberry-pi-3-modell-b
+2026-12-10T20:44:00+00:00,price,Raspberry Pi Zero 2 W,18.90,20.90,https://www.berrybase.de/raspberry-pi-zero-2-w
+2026-12-10T20:44:00+00:00,price,Raspberry Pi Zero 2 WH,21.90,23.90,https://www.berrybase.de/raspberry-pi-zero-2-wh
+2026-12-10T20:44:00+00:00,stock,Raspberry Pi Zero 2 WH,out of stock,in stock,https://www.berrybase.de/raspberry-pi-zero-2-wh

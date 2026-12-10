@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T18:47:47+00:00",
+  "checked_at": "2026-12-10T20:44:00+00:00",
   "count": 18,
   "items": {
     "https://www.berrybase.de/raspberry-pi-3-modell-a": {
@@ -96,14 +96,14 @@
     "https://www.berrybase.de/raspberry-pi-zero-2-w": {
       "in_stock": false,
       "key": "https://www.berrybase.de/raspberry-pi-zero-2-w",
-      "price": "18.90",
+      "price": "20.90",
       "title": "Raspberry Pi Zero 2 W",
       "url": "https://www.berrybase.de/raspberry-pi-zero-2-w"
     },
     "https://www.berrybase.de/raspberry-pi-zero-2-wh": {
-      "in_stock": false,
+      "in_stock": true,
       "key": "https://www.berrybase.de/raspberry-pi-zero-2-wh",
-      "price": "21.90",
+      "price": "23.90",
       "title": "Raspberry Pi Zero 2 WH",
       "url": "https://www.berrybase.de/raspberry-pi-zero-2-wh"
     },
