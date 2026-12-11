@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T20:44:00+00:00",
+  "checked_at": "2026-12-11T21:51:46+00:00",
   "count": 18,
   "items": {
     "https://www.berrybase.de/raspberry-pi-3-modell-a": {
@@ -82,7 +82,7 @@
     "https://www.berrybase.de/raspberry-pi-5-4gb-ram": {
       "in_stock": true,
       "key": "https://www.berrybase.de/raspberry-pi-5-4gb-ram",
-      "price": "123.90",
+      "price": "127.90",
       "title": "Raspberry Pi 5, 4GB RAM",
       "url": "https://www.berrybase.de/raspberry-pi-5-4gb-ram"
     },
